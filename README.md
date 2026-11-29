@@ -1,4 +1,4 @@
-<!### Hi, I'm Setayesh 👋
+Hi, I'm Setayesh 👋
 
 I am an undergraduate **Computer Science** student passionate about **Data Mining**, **Machine Learning**, and **interdisciplinary research**. I focus on building strong theoretical foundations from core textbooks and implementing algorithms from scratch alongside applied data-driven projects.
 
@@ -11,4 +11,4 @@ I am an undergraduate **Computer Science** student passionate about **Data Minin
 ### 🛠️ Languages & Frameworks
 - **Programming Language:** Python
 - **Data Science & ML:** NumPy, pandas, Scikit-learn, PyTorch, Matplotlib, Weka
-- **Computer Vision :** OpenCV, MediaPipe --
+- **Computer Vision :** OpenCV, MediaPipe 
